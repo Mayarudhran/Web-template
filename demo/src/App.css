@@ -1,0 +1,60 @@
+body{
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+  min-height: 100vh;
+}
+*{
+  box-sizing: border-box;
+}
+header, nav,main,aside,footer{
+  padding: 12px;
+  text-align: center;
+
+}
+
+.container{
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+}
+
+.column{
+  display: flex;
+  flex: 1;
+  /* background-color: aqua; */
+  
+}
+header{
+  background-color: red;
+  height: 60px;
+  color: white;
+
+}
+footer{
+  background-color: blanchedalmond;
+  height:100px;
+  color: rgb(0, 0, 0);
+  margin-top: auto;
+}
+nav{
+  background-color: rgb(140, 187, 223);
+  /* flex shrink vanthu resize pana mudiyathu */
+  flex-shrink: 0;  
+  width: 150px;
+  color: #1c0202;
+
+}
+aside{
+  background-color: rgb(218, 218, 32);
+  flex-shrink: 0;
+  width: 150px;
+  color: #1c0202;
+}
+main{
+  background-color: rgb(136, 227, 91);
+  /* flex grow-> full width edthukum */
+  flex-grow: 1;
+}
